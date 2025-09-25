@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Malushte Chafa Villa — 2BHK Sea-Facing Retreat</title>
+    <meta name="description"
+        content="Malushte Chafa — A serene 2BHK sea-facing villa with wooden interiors. Book now!" />
+
+    <!-- Google fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind (quick start CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sea-teal': '#0E7490',
+                        'wood-brown': '#8B5E3C',
+                        'sand-beige': '#F5E6D3',
+                        'gold-sand': '#E0A75E',
+                        'charcoal': '#2C2C2C'
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: #FAF9F7;
+            color: #222;
+            font-family: Poppins, sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: Playfair Display, serif;
+        }
+
+        .hero-img {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(180deg, rgba(14, 116, 144, 0.04), rgba(224, 167, 94, 0.02));
+        }
+
+        /* lightbox */
+        .lb-back {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 80;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .lb-back img {
+            max-width: 95%;
+            max-height: 95%;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- NAV -->
+    <header class="bg-white shadow sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 md:px-6 flex items-center justify-between py-3">
+            <a href="#" class="flex items-center gap-3">
+                <div
+                    class="w-10 h-10 rounded-md bg-wood-brown flex items-center justify-center text-white font-semibold">
+                    MC</div>
+                <div>
+                    <div class="text-lg font-semibold">Malushte Chafa Villa</div>
+                    <div class="text-xs text-gray-600">2BHK • Sea-Facing • Wooden Interiors</div>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex gap-6 items-center text-sm">
+                <a href="#about" class="hover:text-sea-teal">About</a>
+                <a href="#villa" class="hover:text-sea-teal">Villa</a>
+                <a href="#gallery" class="hover:text-sea-teal">Gallery</a>
+                <a href="#reviews" class="hover:text-sea-teal">Reviews</a>
+                <a href="#contact" class="hover:text-sea-teal">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a id="callNav" href="tel:PHONE_PLACEHOLDER"
+                    class="hidden md:inline-block bg-sea-teal text-white px-4 py-2 rounded-md shadow-sm">Call Now</a>
+                <button id="menuBtn" class="md:hidden p-2 rounded border"><svg xmlns="http://www.w3.org/2000/svg"
+                        class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button>
+            </div>
+        </div>
+
+        <!-- mobile menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-4 flex flex-col gap-3">
+                <a href="#about" class="text-sm">About</a>
+                <a href="#villa" class="text-sm">Villa</a>
+                <a href="#gallery" class="text-sm">Gallery</a>
+                <a href="#reviews" class="text-sm">Reviews</a>
+                <a href="#contact" class="text-sm">Contact</a>
+            </div>
+        </div>
+    </header>
+    <!-- VIDEO HERO (new, full width at the top) -->
+    <section class="relative w-full h-[85vh] overflow-hidden">
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+            <source
+                src="https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FWhatsApp%20Video%202025-07-27%20at%2007.50.57.mp4?alt=media&token=67e7c99b-fdbb-4d4e-9b72-51b324d93062"
+                type="video/mp4" />
+            Your browser does not support HTML5 video.
+        </video>
+
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Centered Text -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4">
+            <h1 class="text-3xl md:text-5xl font-heading font-bold">Welcome to Malushte Chafa Villa</h1>
+            <p class="mt-3 text-lg md:text-xl">A serene 2BHK sea-facing villa with warm wooden interiors</p>
+            <div class="mt-6 flex gap-4">
+                <a href="tel:PHONE_PLACEHOLDER" class="px-5 py-3 bg-sea-teal rounded text-white">Call Now</a>
+                <a href="#" id="heroWA" class="px-5 py-3 bg-wood-brown rounded text-white">WhatsApp Us</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HERO -->
+    <section class="max-w-6xl mx-auto px-4 md:px-6 mt-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="md:col-span-2 rounded-lg overflow-hidden h-72 md:h-[520px] relative shadow">
+
+                <!-- Keep heroArea div -->
+                <div id="heroArea" class="h-full w-full relative bg-gray-100">
+
+                    <!-- Background Video -->
+                    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                        <source
+                            src="https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FWhatsApp%20Video%202025-07-27%20at%2007.50.57.mp4?alt=media&token=67e7c99b-fdbb-4d4e-9b72-51b324d93062"
+                            type="video/mp4" />
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <!-- Optional: fallback image if video fails -->
+                    <img src="FIREBASE_IMAGE_FALLBACK.jpg" alt="Villa view"
+                        class="absolute inset-0 w-full h-full object-cover" />
+
+                </div>
+
+                <!-- Overlay text (unchanged) -->
+                <div class="absolute left-6 bottom-6 p-4 bg-white/80 rounded-md backdrop-blur-sm">
+                    <h1 class="text-2xl md:text-4xl font-semibold">Malushte Chafa Villa</h1>
+                    <p class="text-sm md:text-base text-gray-700">A serene 2BHK sea-facing villa with warm wooden
+                        interiors</p>
+                    <div class="mt-3 flex gap-3">
+                        <a id="heroCall" href="tel:PHONE_PLACEHOLDER"
+                            class="px-4 py-2 rounded-md bg-sea-teal text-white">Call</a>
+                        <a id="heroWA" href="#" class="px-4 py-2 rounded-md bg-wood-brown text-white">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="rounded-lg p-5 bg-white shadow-md h-72 md:h-[520px]">
+                <h3 class="font-semibold text-lg mb-2">Quick Info</h3>
+                <ul class="text-sm space-y-2">
+                    <li><strong>Type:</strong> Private 2BHK Villa</li>
+                    <li><strong>View:</strong> Sea-facing balcony</li>
+                    <li><strong>Theme:</strong> Wooden interiors & flooring</li>
+                    <li><strong>Capacity:</strong> 8-10 guests</li>
+                    <li><strong>Amenities:</strong> WiFi · Hot water · Parking · Kitchen</li>
+                </ul>
+                <div class="mt-5">
+                    <a id="bookTop" href="#" class="block text-center py-2 bg-gold-sand rounded text-white">Request
+                        Custom Price</a>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-6xl mx-auto px-4 md:px-6 mt-10">
+        <div class="bg-white rounded-lg shadow-md p-6 md:p-10 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+            <div>
+                <h2 class="text-2xl font-semibold mb-3 text-sea-teal">About Malushte Chafa</h2>
+                <p class="text-gray-700 mb-3">Perched on a scenic sea-facing hill, Malushte Chafa is a cosy
+                    wooden-finish 2BHK villa offering privacy, nature views and easy access to beaches and local sights.
+                    Perfect for families and friends seeking a peaceful coastal retreat.</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                    <div class="flex gap-2 items-start"><span class="text-wood-brown font-semibold">●</span> Sea-facing
+                        balcony & window seating</div>
+                    <div class="flex gap-2 items-start"><span class="text-wood-brown font-semibold">●</span> Polished
+                        wooden floors & handcrafted furniture</div>
+                    <div class="flex gap-2 items-start"><span class="text-wood-brown font-semibold">●</span> Fully
+                        furnished bedrooms & kitchen</div>
+                    <div class="flex gap-2 items-start"><span class="text-wood-brown font-semibold">●</span> Parking &
+                        local guide on request</div>
+                </div>
+            </div>
+
+            <div class="rounded-md overflow-hidden shadow-sm">
+                <img id="aboutImg" src="IMAGE_PLACEHOLDER" alt="Villa sea view" class="w-full h-64 object-cover" />
+            </div>
+        </div>
+    </section>
+
+    <!-- VILLA / ROOMS -->
+    <section id="villa" class="max-w-6xl mx-auto px-4 md:px-6 mt-8">
+        <h3 class="text-xl font-semibold mb-4 text-charcoal">Our Villa — 2BHK</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="md:col-span-2 bg-white p-6 rounded-lg shadow">
+                <p class="text-gray-700 mb-4">Two comfortable bedrooms with wooden beds, a cosy living area with
+                    panoramic sea views and a balcony for sunsets. Basic kitchen setup available; caretaker/cook can be
+                    arranged on request.</p>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="p-4 border rounded">
+                        <h4 class="font-semibold">Bedroom 1</h4>
+                        <p class="text-sm text-gray-600">Double bed · Attached bathroom · Sea view</p>
+                    </div>
+                    <div class="p-4 border rounded">
+                        <h4 class="font-semibold">Bedroom 2</h4>
+                        <p class="text-sm text-gray-600">Double bed or twin setup · Wooden decor</p>
+                    </div>
+                    <div class="p-4 border rounded">
+                        <h4 class="font-semibold">Living Area</h4>
+                        <p class="text-sm text-gray-600">Window seating with cushions · Balcony access</p>
+                    </div>
+                    <div class="p-4 border rounded">
+                        <h4 class="font-semibold">Kitchen</h4>
+                        <p class="text-sm text-gray-600">Basic cookware · Gas stove · Fridge</p>
+                    </div>
+                </div>
+
+                <h4 class="mt-6 font-semibold">Amenities</h4>
+                <div class="mt-3 grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm">
+                    <span>WiFi</span><span>Hot water</span><span>Parking</span>
+                    <span>TV</span><span>Bed linen</span><span>Balcony</span>
+                </div>
+            </div>
+
+            <aside class="bg-white p-6 rounded-lg shadow">
+                <h4 class="font-semibold mb-2">Get a Quote</h4>
+                <p class="text-gray-700 text-sm">Start rates from <strong>₹9500/night</strong> — seasonal rates apply.
+                    Long-stay & group discounts available.</p>
+
+                <div class="mt-4">
+                    <a id="bookPrice" href="#" class="block text-center py-3 bg-wood-brown text-white rounded">Book /
+                        Enquire</a>
+                </div>
+
+                <div class="mt-6 text-xs text-gray-500">
+                    <p><strong>Check-in:</strong> 2:00 PM</p>
+                    <p><strong>Check-out:</strong> 11:00 AM</p>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="max-w-6xl mx-auto px-4 md:px-6 mt-10">
+        <h3 class="text-xl font-semibold mb-4 text-sea-teal">Guest Reviews</h3>
+        <div id="reviewsWrap" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- JS will inject testimonial cards -->
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="max-w-6xl mx-auto px-4 md:px-6 mt-10">
+        <h3 class="text-xl font-semibold mb-4 text-charcoal">Gallery</h3>
+        <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+            <!-- images via JS -->
+        </div>
+    </section>
+
+    <!-- MAP & NEARBY -->
+    <section class="max-w-6xl mx-auto px-4 md:px-6 mt-10 mb-8">
+        <div class="bg-white rounded-lg shadow p-6 md:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <h4 class="font-semibold">Nearby Attractions</h4>
+                <ul class="mt-3 list-disc pl-5 text-sm text-gray-700">
+                    <li>Sandy beaches & cliff viewpoints</li>
+                    <li>Local seafood stalls & markets</li>
+                    <li>Temples & scenic nature trails</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-2">Location</h4>
+                <div class="w-full h-56 rounded overflow-hidden border">
+                    <iframe id="gmap" class="w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        src="" title="Location"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 md:px-6 mb-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h4 class="font-semibold text-lg mb-3">Contact & Booking</h4>
+                <p class="text-sm text-gray-700 mb-4">Message via WhatsApp or call directly. We'll reply within a few
+                    hours.</p>
+
+                <div class="text-sm space-y-2">
+                    <p><strong>Phone:</strong> <a id="phoneLink" href="tel:PHONE_PLACEHOLDER"
+                            class="text-sea-teal">PHONE_PLACEHOLDER</a></p>
+                    <p><strong>WhatsApp:</strong> <a id="waLink" href="#" class="text-sea-teal">Message on WhatsApp</a>
+                    </p>
+                    <p><strong>Email:</strong> <a id="emailLink" href="mailto:EMAIL_PLACEHOLDER"
+                            class="text-sea-teal">EMAIL_PLACEHOLDER</a></p>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <form id="contactForm" class="space-y-3">
+                    <div>
+                        <label class="block text-sm">Name</label>
+                        <input required name="name" class="w-full mt-1 p-2 border rounded" placeholder="Your name" />
+                    </div>
+                    <div>
+                        <label class="block text-sm">Phone</label>
+                        <input required name="phone" class="w-full mt-1 p-2 border rounded"
+                            placeholder="Phone / WhatsApp" />
+                    </div>
+                    <div>
+                        <label class="block text-sm">Dates</label>
+                        <input name="dates" class="w-full mt-1 p-2 border rounded" placeholder="Check-in — Check-out" />
+                    </div>
+                    <div>
+                        <label class="block text-sm">Message</label>
+                        <textarea name="message" rows="3" class="w-full mt-1 p-2 border rounded"
+                            placeholder="Any special requests"></textarea>
+                    </div>
+
+                    <div class="flex gap-3">
+                        <button type="submit" class="px-4 py-2 bg-sea-teal text-white rounded">Send Inquiry</button>
+                        <button type="button" id="bookNowBtn" class="px-4 py-2 bg-wood-brown text-white rounded">Message
+                            on WhatsApp</button>
+                    </div>
+
+                    <p id="formMsg" class="text-sm text-green-600 hidden">Message sent (demo).</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t">
+        <div
+            class="max-w-6xl mx-auto px-4 md:px-6 py-6 text-sm text-gray-600 flex flex-col md:flex-row justify-between items-center">
+            <div>© <strong>Malushte Chafa Villa</strong> — Sea-facing 2BHK</div>
+            <div class="mt-3 md:mt-0">Website developed &amp; Managed <span
+                    class="text-gold-sand font-semibold">❤</span> by <span class="font-semibold text-wood-brown">TVASP
+                    SOLUTIONS PVT. LTD.</span></div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a id="waFloat" href="#"
+        class="fixed right-4 bottom-6 z-50 flex items-center gap-3 bg-[#25D366] text-white px-4 py-3 rounded-full shadow-lg">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M...Z" fill="white"></path>
+        </svg>
+        <span class="hidden sm:inline">WhatsApp</span>
+    </a>
+
+    <!-- LIGHTBOX ROOT -->
+    <div id="lbRoot" class="hidden"></div>
+
+    <!-- SCRIPTS -->
+    <script>
+        /***************************************
+         * REPLACE THESE VALUES WITH YOURS:
+         *  - images[] : Firebase image URLs (direct/public links; add ?alt=media if needed)
+         *  - ABOUT_IMAGE : a main image url
+         *  - WHATSAPP_NUMBER (e.g. 9198XXXXXXXX)
+         *  - PHONE_NUMBER (full +91...)
+         *  - EMAIL_ADDRESS
+         *  - MAP_LAT, MAP_LNG
+         ***************************************/
+        const images = [
+            "https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FMalushte-Chafa-SeaView-Aare-Ware.webp?alt=media&token=4ce2c1c4-be40-4001-a635-94eeb42f0cae",
+            "https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FMalushte-Chafa-SeaView-Aare-Ware-Balcony1.webp?alt=media&token=0cd06293-8820-4afd-a576-3034872fac99",
+            "https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FMalushte-Chafa-SeaView-Aare-Ware-Seating.webp?alt=media&token=83743d13-d8a5-4238-bfb2-7082fb6eb4be",
+            "https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FMalushte-Chafa-SeaView-Aare-Ware-Bedroom1.webp?alt=media&token=51fa966b-dd26-4331-8e1e-4d153d877576",
+            "https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FMalushte-Chafa-SeaView-Aare-Ware-Bedroom2.webp?alt=media&token=f449394d-135f-4def-b99c-9755159f05f7",
+            "https://firebasestorage.googleapis.com/v0/b/konkandekho-158ab.firebasestorage.app/o/Chafa%2FMalushte-Chafa-SeaView-Aare-Ware-Hall.webp?alt=media&token=29aad476-6c90-4695-958c-1eaac5aa30c9"
+        ];
+        const ABOUT_IMAGE = images[1] || "FIREBASE_IMAGE_2";
+        const WHATSAPP_NUMBER = "918380064344"; // no + sign, e.g. 9198XXXXXXXX
+        const PHONE_NUMBER = "918380064344"; // with country code e.g. +9198XXXXXXX
+        const EMAIL_ADDRESS = "malushtechafa.com";
+        const MAP_LAT = "17.104791235166047° N";
+        const MAP_LNG = "73.29015778018795° EG";
+
+        /* ----------------- HERO slider ----------------- */
+        const heroArea = document.getElementById('heroArea');
+        let idx = 0;
+        function renderHero() {
+            heroArea.innerHTML = '';
+            const img = document.createElement('img');
+            img.className = 'absolute inset-0 w-full h-full hero-img';
+            img.src = images[idx] || ABOUT_IMAGE;
+            img.alt = 'hero';
+            heroArea.appendChild(img);
+            idx = (idx + 1) % Math.max(images.length, 1);
+            setTimeout(renderHero, 4500);
+        }
+        if (images.length) renderHero();
+        else heroArea.innerHTML = '<div class="w-full h-full flex items-center justify-center text-gray-500">Add Firebase image URLs in script</div>';
+
+        // ABOUT image fill
+        document.getElementById('aboutImg').src = ABOUT_IMAGE;
+
+        /* -------------- Gallery & lightbox -------------- */
+        const galleryGrid = document.getElementById('galleryGrid');
+        const lbRoot = document.getElementById('lbRoot');
+        function openLB(url) {
+            lbRoot.innerHTML = `<div class="lb-back" id="lbBack"><img src="${url}" alt="img" /><button id="lbClose" class="absolute top-6 right-6 text-white bg-black/50 px-3 py-1 rounded">Close</button></div>`;
+            lbRoot.classList.remove('hidden');
+            document.getElementById('lbClose').onclick = () => { lbRoot.innerHTML = ''; lbRoot.classList.add('hidden'); };
+        }
+        images.forEach((u, i) => {
+            const d = document.createElement('div');
+            d.className = 'rounded overflow-hidden cursor-pointer shadow-sm bg-white';
+            d.innerHTML = `<img src="${u}" loading="lazy" alt="gallery ${i + 1}" class="w-full h-40 object-cover" />`;
+            d.onclick = () => openLB(u);
+            galleryGrid.appendChild(d);
+        });
+
+        /* -------------- Testimonials (example) -------------- */
+        const reviews = [
+            { name: "Kim Schneider", rating: 5, text: "I spent two nights here with my friends and it was truly an unforgettable experience!The villa is surrounded by nature and offers an unrivalled view over the jungle and the backwaters to the sea. Watching the sunset from here is simply magical. The house itself is very nice, clean and equipped with everything you need.The owners are very friendly and helpful, which makes the whole stay very uncomplicated.I will definitely stay here again on my next trip to India. I can highly recommend a stay here to anyone who loves nature and is looking for a quiet, unique and secluded place. I look forward to coming back!.", avatar: "" },
+            { name: "Tapish Solanki", rating: 5, text: "I recently stayed at this villa with my family, and I must say, it was a fantastic experience. The view from the villa was absolutely breathtaking, offering stunning vistas that made the whole stay so much more special. The villa itself was very clean, with every corner well-maintained and organized.The amenities provided were ensuring that all our needs were met. Whether it was the kitchen appliances or comfortable bedding, everything was perfectly in place.The owner was incredibly kind and easily reachable. They were also very accommodating and offered to help arrange taxis, which was great because reaching the villa can be a bit tricky without prior arrangements.The aunty who provided homemade meals was absolutely amazing (the owner can help to contact her).Overall, it was a wonderful experience, and I highly recommend this villa to anyone looking for a peaceful, clean, and well-equipped getaway. Just be sure to arrange a taxi in advance for a smooth arrival..", avatar: "" },
+            { name: "Yogesh VJ", rating: 5, text: "Surreal experience. Nicely snugged on a hilltop amid lush greenery, adorned with thoughtful creativity and a complete wooden architecture with a blend of classic and modern fittings. It’s a place to spend a peaceful time with friends and family. Highly recommended for groups !", avatar: "" }
+        ];
+        const reviewsWrap = document.getElementById('reviewsWrap');
+        reviews.forEach(r => {
+            const card = document.createElement('div');
+            card.className = 'p-4 rounded-lg testimonial-card shadow-sm';
+            card.innerHTML = `<div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center text-gray-600">${r.name.charAt(0)}</div><div><div class="font-semibold">${r.name}</div><div class="text-xs text-yellow-500">${'★'.repeat(r.rating)}</div></div></div><p class="text-sm text-gray-700 italic">${r.text}</p>`;
+            reviewsWrap.appendChild(card);
+        });
+
+        /* -------------- Map -------------- */
+        const gmap = document.getElementById('gmap');
+        if (MAP_LAT && MAP_LNG && MAP_LAT !== 'MAP_LAT') {
+            gmap.src = `https://www.google.com/maps?q=${MAP_LAT},${MAP_LNG}&z=14&output=embed`;
+        } else {
+            // fallback search query - change to real coords later
+            gmap.src = `https://maps.google.com/maps?width=100%25&height=600&hl=en&q=malushte%20chafa&t=&z=12&ie=UTF8&iwloc=B&output=embed`;
+        }
+
+        /* -------------- WhatsApp links -------------- */
+        function waHref(number, text = 'Hello, I want to book Malushte Chafa Villa') {
+            if (!number) return '#';
+            return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+        }
+        const waLink = waHref(WHATSAPP_NUMBER);
+        document.getElementById('heroWA').href = waLink;
+        document.getElementById('bookTop').href = waLink;
+        document.getElementById('bookPrice').href = waLink;
+        document.getElementById('bookNowBtn').onclick = () => window.open(waLink, '_blank');
+        document.getElementById('waFloat').href = waLink;
+        // phone/email nodes
+        document.getElementById('phoneLink').href = `tel:${PHONE_NUMBER}`;
+        document.getElementById('phoneLink').innerText = PHONE_NUMBER;
+        document.getElementById('emailLink').href = `mailto:${EMAIL_ADDRESS}`;
+        document.getElementById('emailLink').innerText = EMAIL_ADDRESS;
+        document.getElementById('callNav').href = `tel:${PHONE_NUMBER}`;
+
+        /* -------------- Contact form (demo) -------------- */
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const fd = new FormData(contactForm);
+            const name = fd.get('name');
+            const phone = fd.get('phone');
+            const dates = fd.get('dates') || '';
+            const message = fd.get('message') || '';
+            // demo mailto - replace with Formspree/Firebase integration later if desired
+            const mailto = `mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent('Booking inquiry from ' + name)}&body=${encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nDates: ${dates}\nMessage: ${message}`)}`;
+            window.location.href = mailto;
+            document.getElementById('formMsg').classList.remove('hidden');
+        });
+
+        /* -------------- Mobile menu toggle -------------- */
+        const menuBtn = document.getElementById('menuBtn'), mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    </script>
+</body>
+
+</html>
